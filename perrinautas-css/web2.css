@@ -1,0 +1,1150 @@
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --white: #fff;
+    --divider-color: #eeecec;
+    --dark-primary-color: #ff6f2a;
+    --light-primary-color: #ffecb3;
+    --primary-color: #ffc107;
+
+    --primary-text: #272727;
+    --secondary-text: #b3b3b3;
+    --title-color: #FFE24C;
+
+    --font-LOGO-Nabla: "Nabla", system-ui;
+    --font-H1-Barriecito: "Barriecito", system-ui;
+    --font-H2-Orbitron: "Orbitron", sans-serif;
+    --font-main-Trebuchet-MS: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    --transition: 0.3s ease;
+}
+
+body {
+    background-image: url(../perrinautas-img/fondo.jpg);
+    background-repeat: repeat;
+    background-position: center;
+
+}
+
+/******TIPOGRAFIAS GENERALES********/
+h1 {
+    font-family: var(--font-H1-Barriecito);
+    font-size: 2rem;
+}
+
+h2,
+h3 {
+    font-family: var(--font-H2-Orbitron);
+    font-size: 1.5rem;
+}
+
+p {
+    font-family: var(--font-main-Trebuchet-MS);
+    font-size: 1rem;
+}
+
+/******AQUI COMIENZA LA CABECERA******/
+header {
+    max-width: 1200px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--secondary-text);
+    background-image: url(../perrinautas-img/pikara-ori-inicio-1200px.png);
+    background-size: cover;
+}
+
+.barra-navegador {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-LOGO-Nabla);
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.logo a:hover {
+    font-size: 2rem;
+    /* border-top: 10px solid var(--white); */
+}
+
+nav a {
+    margin: 15px 30px;
+    padding: 30px;
+    text-decoration: none;
+    font-size: 1rem !important;
+    font-family: var(--font-H2-Orbitron);
+    font-weight: 700 !important;
+    border-top: 3px solid var(--dark-primary-color) !important;
+    color: var(--dark-primary-color) !important;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    font-family: var(--font-H1-Barriecito);
+    color: var(--white) !important;
+    font-size: 1.1rem !important;
+    border-top: 10px solid var(--white) !important;
+}
+
+/* este codigo es para que el NAV sea transparente */
+.bg-body-tertiary {
+    background-color: transparent !important;
+}
+
+.titulo-cabecera {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 90%;
+}
+
+.titulo-cabecera h1 {
+    font-family: var(--font-LOGO-Nabla);
+    font-size: 5rem;
+}
+
+.titulo-cabecera h2 {
+    font-family: var(--font-H1-Barriecito);
+    font-size: 3rem;
+    color: var(--white);
+}
+
+/******AQUI TERMINA LA CABECERA****/
+
+/******AQUI COMIENZA EL MAIN****/
+main {
+    max-width: 1200px;
+    background-color: #ffecb3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 1px solid red; */
+}
+
+/************AQUI COMIENZAN LAS SECTIONS*****/
+main section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    width: 100%;
+    margin: 0 30px;
+    padding: 30px;
+    /* border: 1px solid blue; */
+}
+
+main section h2 {
+    font-family: var(--font-H1-Barriecito);
+    font-size: 1.8rem;
+    padding: 20px;
+}
+
+main section p {
+    font-family: var(--font-main-Trebuchet-MS);
+    font-size: 1.2rem;
+    padding: 20px;
+    text-align: justify;
+}
+
+main section .section-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    /* border: 1px solid chartreuse; */
+}
+
+/****este es la segunda sección perris del home****/
+main section .section-row .columnas {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 48%;
+    height: 600px;
+    margin: 0 10px;
+    /* border: 3px solid crimson; */
+}
+
+main section .section-row .columnas .foto-perri {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../perrinautas-img/pika-ori-600px.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    width: auto;
+    margin: 0;
+    border-bottom-right-radius: 100px;
+    color: var(--white);
+    /* border: 3px solid rgb(0, 255, 42); */
+}
+
+main section .section-row .perri {
+    width: 400px;
+    padding: 10px;
+    background-color: var(--light-primary-color);
+    border-radius: 25px;
+    /* border: 1px solid cyan; */
+
+}
+
+main section .section-row .perri h1 {
+    font-size: 2rem;
+}
+
+main section .section-row .perri p {
+    font-size: 1rem;
+}
+
+/****este es la cuarta sección perris del home****/
+main section .section-row .article-aventuras {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+    margin: 10px;
+    /* border: 1px solid red; */
+}
+
+main section .section-row .article-aventuras h1 {
+    font-family: var(--font-H1-Barriecito);
+    font-size: 2rem;
+}
+
+main section .section-row .article-aventuras h2,
+h3 {
+    font-family: var(--font-H2-Orbitron);
+    font-size: 1.5rem;
+}
+
+main section .section-row .article-aventuras p {
+    font-family: var(--font-main-Trebuchet-MS);
+    font-size: 1rem;
+}
+
+/****articulos en pagina nosotras****/
+main section .section-row .article-perris {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 48%;
+    padding: 30px;
+    font-family: var(--font-main-Trebuchet-MS);
+    font-size: 1rem;
+    margin: 30px;
+    /* border: 1px solid red; */
+}
+
+main section .section-row .article-perris .img1 {
+    background-image: url(../perrinautas-img/Pikara-Ori-parque-350px.png);
+    background-size: cover;
+    /* border: 3px solid rebeccapurple; */
+}
+
+main section .section-row .article .img2 {
+    background-image: url(../perrinautas-img/paseo-playa-350px.png);
+    background-size: cover;
+    /* border: 3px solid rebeccapurple; */
+
+}
+
+/*****AQUI COMIENZAN LOS EFECTOS Y ANIMACIONES*****/
+/* esto es para hacer que algo gire */
+.giro {
+    margin: 30px;
+}
+
+.giro :hover {
+    transition: transform 0.5s ease-in-out;
+    transform: rotate(360deg);
+    /* scale(1.3); */
+}
+
+/*****AQUI COMIENZAN LOS ID*****/
+#fondo-blanco {
+    background-color: var(--white);
+}
+
+#fondo-color1 {
+    background-color: var(--light-primary-color);
+}
+
+#fondo-color2 {
+    background-color: var(--primary-color);
+}
+
+/*******ESTOS SON LOS ELEMENTOS ESPECIALES******/
+.boton {
+    width: 200px;
+    height: 60px;
+    border-radius: 8px;
+    border-color: var(--dark-primary-color);
+    background-color: var(--dark-primary-color);
+    color: var(--white);
+    margin: 30px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+    font-family: var(--font-H2-Orbitron);
+    font-weight: 600;
+}
+
+.boton a {
+    text-decoration: none;
+    color: var(--white);
+
+}
+
+.boton a:hover {
+    color: var(--white);
+}
+
+.foto-centrada {
+    margin: 0 auto;
+    max-width: 300px;
+    margin-bottom: 30px;
+}
+
+/*****AQUI COMIENZAN LOS ID*****/
+#fondo-blanco {
+    background-color: var(--white);
+}
+
+#fondo-color1 {
+    background-color: var(--light-primary-color);
+}
+
+#fondo-color2 {
+    background-color: var(--primary-color);
+}
+
+/******FORMULARIOS******/
+
+/******FORMULARIO DE SUSCRIPCION A LAS NOVEDADES (INICIO)********/
+.form-suscripcion {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.form-suscripcion input[type="email"] {
+    width: 65%;
+    padding: 10px;
+    font-size: 1rem;
+    font-family: var(--font-H2-Orbitron);
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-suscripcion button {
+    width: 35%;
+    margin-top: 0;
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: var(--dark-primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-H2-Orbitron);
+    font-weight: 600;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.form-suscripcion button:hover {
+    background-color: var(--primary-color);
+}
+
+/******FORMULARIO LOGEARSE****/
+.form-loging {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 98%;
+    padding: 1em;
+    text-align: center;
+    background-color: var(--light-primary-color);
+    font-family: var(--font-H2-Orbitron);
+    /* border: 3px solid green; */
+}
+
+.form-loging fieldset {
+    background-color: var(--light-primary-color);
+    width: 100%;
+    /* border: 3px solid blue; */
+}
+
+.form-loging form label {
+    text-align: right;
+    margin-top: 1em;
+}
+
+.form-loging input[type="text"],
+.form-loging input[type="password"] {
+    width: 35%;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-loging button {
+    width: 20%;
+    margin-top: 0;
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: var(--dark-primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-H2-Orbitron);
+    font-weight: 600;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.form-loging button:hover {
+    background-color: var(--primary-color);
+}
+
+/*******FORMULARIO ALTA COMO USUARIO (NOSOTRAS)****/
+.form-alta {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+    background-color: var(--primary-color);
+    border-radius: 20px;
+    /* border: 3px solid green; */
+}
+
+.form-alta fieldset {
+    display: block;
+    justify-items: center;
+    align-content: space-around;
+    width: 45%;
+    margin: 20px;
+    background-color: var(--light-primary-color);
+    padding: 20px;
+    border-radius: 20px;
+    /* border: 3px solid red; */
+}
+
+.form-alta legend {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: var(--font-H1-Barriecito);
+    margin-bottom: 1rem;
+    text-align: center;
+    color: var(--primary-text);
+}
+
+.form-alta fieldset h3 {
+    margin: 20px 0;
+    font-size: 1rem;
+    color: var(--primary-text);
+}
+
+.form-alta label {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: var(--dark-primary-color);
+    font-family: var(--font-H2-Orbitron);
+    text-align: left;
+}
+
+.form-alta input[type="text"],
+.form-alta input[type="password"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.form-alta input[type="checkbox"] {
+    margin-right: 0.6rem;
+    margin-top: 1rem;
+    width: 5%;
+}
+
+.form-alta input[type="radio"] {
+    width: 5%;
+    padding: 0 10px 0 0;
+
+}
+
+.form-alta a {
+    font-family: var(--font-main-Trebuchet-MS);
+    color: var(--dark-primary-color);
+    text-decoration: none;
+}
+
+.form-alta a:hover {
+    text-decoration: underline;
+}
+
+.form-alta button[type="submit"] {
+    display: block;
+    width: 50%;
+    padding: 0.75rem;
+    margin-top: 1.5rem;
+    font-family: var(--font-H2-Orbitron);
+    background-color: var(--dark-primary-color);
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-alta button[type="submit"]:hover {
+    background-color: var(--dark-primary-color);
+}
+
+/******ESTE ES EL FORMULARIO DE CONTACTO (CONTACTO)******/
+.form-contacto {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--light-primary-color);
+    color: var(--dark-primary-color);
+}
+
+.form-contacto legend {
+    font-family: var(--font-H1-Barriecito);
+    font-size: 1.5rem;
+    color: var(--primary-text);
+    text-align: center;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none !important;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 5px;
+    font-family: var(--font-H2-Orbitron);
+    font-size: 1rem;
+}
+
+.form-contacto button {
+    background-color: var(--dark-primary-color) !important;
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 40% !important;
+    margin: 0 auto;
+}
+
+.form-contacto button:hover {
+    background-color: var(--dark-primary-color);
+}
+
+.form-contacto button {
+    transition: background-color 0.3s ease;
+}
+
+.form-contacto button:hover {
+    background-color: var(--dark-primary-color);
+}
+
+/********FORMULARIO DE INSCRIPCION ACTIVIDADES*****/
+.form-insc {
+    width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: var(--light-primary-color);
+
+    border-radius: 8px;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.1);
+    font-family: var(--font-H2-Orbitron);
+    color: var(--dark-primary-color);
+    /* border: 3px solid #0f40a8; */
+}
+
+.form-insc label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-insc input,
+select {
+    width: 80%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/*algo pasa aqui que el button no cambia*/
+.form-insc button {
+    width: 50%;
+    margin-top: 15px;
+    background-color: var(--dark-primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-insc button:hover {
+    background-color: var(--primary-color);
+}
+
+/****calendario de activiades****/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    min-width: 120px;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: var(--light-primary-color);
+}
+
+td {
+    height: 80px;
+    vertical-align: top;
+}
+
+.materia {
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+.hora {
+    font-size: 12px;
+    color: var(--primary-text);
+}
+
+/*****fin tabla calendario***/
+
+
+
+
+/*****FORMULARIO CONOCER VALORACION****/
+/* COMENTARIO
+
+VALORACION ACTIVIDADES
+
+CALIFICACION DE LOS PASEOS */
+
+
+/******FORMULARIO SUBIR ARCHIVO*****/
+.form-subir-archivo {
+    width: 80%;
+}
+
+
+/******FIN FORMULARIOS*****/
+
+
+/****AQUI ACABA EL MAIN****/
+
+
+/****FOOTER*****/
+
+.contenedor-footer {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    background-color: var(--dark-primary-color);
+    color: var(--light-primary-color);
+    padding: 40px 20px;
+    font-family: var(--font-main-Trebuchet-MS);
+    /* border: 3px solid green; */
+}
+
+.footer-contenedor-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* border: 3px solid blueviolet; */
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 20px;
+    padding: 0 15px;
+    /* border: 3px solid brown; */
+}
+
+.footer-columna h3 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+.footer-columna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-columna ul li {
+    margin-bottom: 8px;
+}
+
+.footer-columna ul li a {
+    color: var(--light-primary-color);
+    text-decoration: none;
+}
+
+.footer-columna ul li a:hover {
+    text-decoration: none;
+    color: var(--white);
+}
+
+.footer-dos {
+    text-align: center;
+    margin-top: 0px;
+    padding-top: 20px;
+    font-size: 14px;
+    color: var(--light-primary-color);
+    /* border: 3px solid greenyellow; */
+}
+
+footer a {
+    font-family: var(--font-main-Trebuchet-MS);
+    text-decoration: none;
+    font-size: 1rem;
+    color: var(--white);
+    margin: 0 10px;
+}
+
+footer a:hover {
+    font-family: var(--font-H2-Orbitron);
+    font-size: 1.1rem;
+    color: var(--white);
+}
+
+/***esto va en la seccion de mediaquery***/
+/* Estilos responsivos para móviles de la tabla */
+@media screen and (max-width: 768px) {
+
+    table,
+    thead,
+    tbody,
+    th,
+    td,
+    tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+        /* Ocultamos los encabezados tradicionales */
+    }
+
+    tr {
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        background-color: #fff;
+        padding: 10px;
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px;
+        text-align: left;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        color: #333;
+    }
+}
+
+
+
+
+
+/*******MACRO MEDIA RESPONSIVE******/
+@media screen and (max-width:1024px) {
+    main section {
+        margin: 0;
+        padding: 0;
+    }
+
+    section .section-row {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    main section .section-row .columnas {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 60%;
+        height: 600px;
+        margin: 20px;
+        /* border: 3px solid crimson; */
+    }
+
+    /******FORMULARIO LOGEARSE****/
+    .form-loging {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+    }
+
+    img {
+        width: 400px;
+        height: auto;
+    }
+
+    .contenedor-footer {
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0 auto;
+    }
+
+    .footer-columna {
+        flex-direction: column;
+        min-width: 400px;
+    }
+
+    .footer-columna h3 {
+        margin-bottom: 30px;
+    }
+
+}
+
+@media screen and (max-width:768px) {
+    header {
+        background-image: url(../perrinautas-img/pikara-ori-inicio-768px.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 408px;
+    }
+
+    .barra-navegador {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .navbar>.container-fluid {
+        justify-content: center !important;
+    }
+
+    .navbar-toggler {
+        border: solid var(--dark-primary-color) !important;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none !important;
+
+    }
+
+    section .section-row {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    main section .section-row .article-perris {
+        width: 90%;
+        padding: 10px;
+        font-family: var(--font-main-Orbitron);
+        font-size: 1em;
+        margin: 10px;
+        /* border: 1px solid red; */
+    }
+
+    main section .section-row .columnas {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 100%;
+        height: 600px;
+        margin: 20px;
+        /* border: 3px solid crimson; */
+    }
+
+    /* formulario suscripcion */
+    .form-suscripcion {
+        width: 100%;
+    }
+
+    /******FORMULARIO LOGEARSE****/
+    .form-loging {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .form-loging fieldset {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* border: 3px solid blue; */
+    }
+
+    .form-loging input[type="text"],
+    .form-loging input[type="password"] {
+        width: 60%;
+        padding: 0.5rem;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .form-loging button {
+        width: 30%;
+    }
+
+    /*******FORMULARIO ALTA COMO USUARIO (NOSOTRAS)****/
+    .form-alta {
+        flex-direction: column;
+        align-items: center;
+        border: 3px solid green;
+        width: 90%;
+    }
+
+    .form-alta fieldset {
+        width: 90%;
+        /* border: 3px solid red; */
+    }
+
+    /******ESTE ES EL FORMULARIO DE CONTACTO (CONTACTO)******/
+    .form-contacto {
+        max-width: 90%;
+        font-size: 1rem;
+        /* border: 3px solid cornflowerblue; */
+    }
+
+    .foto-centrada {
+        margin: 0 auto;
+        max-width: 240px;
+        margin-bottom: 10px;
+    }
+
+    footer h3 {
+        height: 0.3rem;
+    }
+
+    .contenedor-footer {
+        /* display: flex; */
+        flex-direction: column;
+        /* flex-wrap: wrap; */
+        justify-content: space-between;
+        /* margin: 0 auto; */
+        padding: 30px;
+    }
+
+    .contenedor-footer {
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0 auto;
+    }
+
+    .footer-columna {
+        flex-direction: column;
+        min-width: 200px;
+    }
+
+    .footer-columna h3 {
+        margin-bottom: 30px;
+    }
+}
+
+@media screen and (max-width:640px) {
+    header {
+        background-image: url(../perrinautas-img/pikara-ori-inicio-640px.png);
+        background-size: cover;
+        height: 340px;
+    }
+
+    .barra-navegador {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar>.container-fluid {
+        justify-content: center !important;
+    }
+
+    .navbar-toggler {
+        border: solid var(--dark-primary-color) !important;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none !important;
+
+    }
+
+    .titulo-cabecera h2 {
+        font-size: 2.5rem;
+    }
+
+    main section {
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+
+    section .section-row {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    /* segunda seccion home */
+    main section .section-row .columnas {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 100%;
+        height: 600px;
+        margin: 10px;
+        /* border: 3px solid crimson; */
+    }
+
+    /* formulario suscripcion */
+    .form-suscripcion {
+        flex-direction: column;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form-suscripcion input[type="email"] {
+        width: 65%;
+    }
+
+    .form-suscripcion button {
+        width: 35%;
+
+    }
+
+    /******FORMULARIO LOGEARSE****/
+    .form-loging {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .form-loging fieldset {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* border: 3px solid blue; */
+    }
+
+    .form-loging input[type="text"],
+    .form-loging input[type="password"] {
+        width: 60%;
+        padding: 0.5rem;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .form-loging button {
+        width: 30%;
+    }
+
+    /*******FORMULARIO ALTA COMO USUARIO (NOSOTRAS)****/
+    .form-alta {
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+        /* border: 3px solid green; */
+    }
+
+    .form-alta fieldset {
+        width: 80%;
+        border: 3px solid red;
+    }
+
+    /******ESTE ES EL FORMULARIO DE CONTACTO (CONTACTO)******/
+    .form-contacto {
+        max-width: 90%;
+        font-size: 1rem;
+        /* border: 3px solid cornflowerblue; */
+    }
+
+    .foto-centrada {
+        margin: 0 auto;
+        max-width: 200px;
+        margin-bottom: 10px;
+    }
+
+    .contenedor-footer {
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0 auto;
+    }
+
+    .footer-columna {
+        flex-direction: column;
+    }
+
+    .footer-columna h3 {
+        margin-bottom: 30px;
+    }
+
+}
